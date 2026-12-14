@@ -14,7 +14,7 @@ window.WEDDING = {
     eng: "Hyungwon",
     role: "신랑",
     desc: "목포 바다처럼 넓은 마음을 가진", // TODO: 소개 문구 다듬기
-    phone: "010-2820-2131", // TODO
+    phone: "***-****-****", // TODO
   },
   bride: {
     name: "박지수",
@@ -22,7 +22,7 @@ window.WEDDING = {
     eng: "Jisoo",
     role: "신부",
     desc: "누구보다 따뜻한 마음을 가진", // TODO: 소개 문구 다듬기
-    phone: "010-5130-7391",
+    phone: "***-****-****",
   },
 
   date: {
@@ -61,19 +61,19 @@ window.WEDDING = {
       {
         label: "신랑 김형원",
         bank: "토스뱅크",
-        number: "100002364045",
+        number: "************",
         holder: "김형원",
       },
       {
         label: "신랑 측 아버지",
         bank: "하나은행",
-        number: "19691026272107",
+        number: "**************",
         holder: "김종성",
       },
       {
         label: "신랑 측 어머니",
         bank: "신한은행",
-        number: "110309932227",
+        number: "************",
         holder: "오현희",
       },
     ],
@@ -81,19 +81,19 @@ window.WEDDING = {
       {
         label: "신부 박지수",
         bank: "농협은행",
-        number: "62402037835",
+        number: "***********",
         holder: "박지수",
       },
       {
         label: "신부 측 아버지",
         bank: "하나은행",
-        number: "11491005389307",
+        number: "**************",
         holder: "박세용",
       },
       {
         label: "신부 측 어머니",
         bank: "국민은행",
-        number: "557210453914",
+        number: "************",
         holder: "김경미",
       },
     ],
